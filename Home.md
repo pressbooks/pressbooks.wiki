@@ -1,1 +1,3 @@
-Welcome to the pressbooks wiki!
+Welcome to the PressBooks wiki!
+
+One day this wiki aspires to be useful. Until then, read about [our Workflow](Workflow).
