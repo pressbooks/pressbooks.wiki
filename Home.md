@@ -1,3 +1,7 @@
 Welcome to the PressBooks wiki!
 
-One day this wiki aspires to be useful. Until then, read about [our workflow](wiki/workflow).
+Read about [our Git workflow](wiki/workflow).
+
+The Issue Tracker is for bug reporting. To discuss the plugin please join and post to [our Google Group](https://groups.google.com/forum/?fromgroups#!forum/pressbooks), or contact us.
+
+Cheers.
