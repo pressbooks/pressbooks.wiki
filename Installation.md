@@ -14,3 +14,5 @@ Assuming  is installed on your server, the following shell commands executed in 
     wp theme enable donham --network
     wp theme enable fitzgerald --network
     wp theme enable austen --network
+
+Note that this does not install the required libraries for export. Instructions to come.
