@@ -1,4 +1,6 @@
-Assuming  is installed on your server, the following shell commands executed in the site root will download and install a fresh version of Pressbooks. Obviously you need to put in the correct information for your server and install on lines 2 and 3.
+1. get wp-cli, see:  http://wp-cli.org/ & follow instructions.
+
+2. Assuming  wp-cli is installed on your server, the following shell commands executed in the site root will download and install a fresh version of Pressbooks. Obviously you need to put in the correct information for your server and install on lines 2 and 3.
 
     wp core download
     wp core config --dbname="dbname" --dbuser="dbuser" --dbpass="dbpass"
