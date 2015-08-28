@@ -4,8 +4,7 @@ Once wp-cli is installed on your server, the following shell commands executed i
 
 ```
 wp core download
-wp core config --dbname="dbname" --dbuser="dbuser" --dbpass="dbpass"
-wp core install --url="http://domain.com" --title="Pressbooks" --admin_user="username" --admin_password="password" --admin_email="user@domain.com" --extra-php <<PHP
+wp core config --dbname="dbname" --dbuser="dbuser" --dbpass="dbpass" --extra-php <<PHP
 /* Pressbooks */
 define( 'WP_DEFAULT_THEME', 'pressbooks-book' );
 define( 'PB_PRINCE_COMMAND', '/usr/bin/prince' );
@@ -13,7 +12,7 @@ define( 'PB_KINDLEGEN_COMMAND', '/opt/kindlegen/kindlegen' );
 define( 'PB_EPUBCHECK_COMMAND', '/usr/bin/java -jar /opt/epubcheck-3.0.1/epubcheck-3.0.1.jar' );
 define( 'PB_XMLLINT_COMMAND', '/usr/bin/xmllint' );
 PHP
-
+wp core install --url="http://domain.com" --title="Pressbooks" --admin_user="username" --admin_password="password" --admin_email="user@domain.com"
 wp core multisite-convert --title="Pressbooks"
 wp plugin delete hello
 wp plugin update-all
