@@ -7,12 +7,6 @@ wp core download
 wp core config --dbname="dbname" --dbuser="dbuser" --dbpass="dbpass"
 wp core install --url="http://domain.com" --title="Pressbooks" --admin_user="username" --admin_password="password" --admin_email="user@domain.com" --extra-php <<PHP
 /* Pressbooks */
-if ( file_exists( ABSPATH . 'wp-content/themes/private-themes.php' ) ) {
-	require_once( ABSPATH . 'wp-content/themes/private-themes.php' );
-} else {
-	\$privatethemes = array();
-}
-\$GLOBALS['PB_SECRET_SAUCE'] = array( 'BOOK_THEMES' => \$privatethemes );
 define( 'WP_DEFAULT_THEME', 'pressbooks-book' );
 define( 'PB_PRINCE_COMMAND', '/usr/bin/prince' );
 define( 'PB_KINDLEGEN_COMMAND', '/opt/kindlegen/kindlegen' );
