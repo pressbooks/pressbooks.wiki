@@ -1,4 +1,4 @@
-# PHP Unit
+# Unit Testing
 
 The Pressbooks unit testing framework was built (then slightly tweaked) using [WP-CLI](https://github.com/wp-cli/wp-cli/wiki/Plugin-Unit-Tests). The tests run automatically on commit via [Travis-CI](https://travis-ci.org/pressbooks/pressbooks) with more in-depth reporting via [Coveralls.io](https://coveralls.io/github/pressbooks/pressbooks?branch=dev)
 
