@@ -1,6 +1,6 @@
 # Unit Testing
 
-The Pressbooks unit testing framework was built (then slightly tweaked) using [WP-CLI](https://github.com/wp-cli/wp-cli/wiki/Plugin-Unit-Tests). The tests run automatically on commit via [Travis-CI](https://travis-ci.org/pressbooks/pressbooks) with more in-depth reporting via [Coveralls.io](https://coveralls.io/github/pressbooks/pressbooks?branch=dev)
+The Pressbooks unit testing framework was built (then slightly tweaked) using [WP-CLI](https://github.com/wp-cli/wp-cli/wiki/Plugin-Unit-Tests). The tests run automatically on commit via [Travis-CI](https://travis-ci.org/pressbooks/pressbooks) with more in-depth reporting via [Codecov](https://codecov.io/gh/pressbooks/pressbooks)
 
 To run the tests locally, do:
 
@@ -15,7 +15,7 @@ phpunit
 * `DBUSER` is your MySQL user name
 * `DBPASS` is your MySQL user password
 * `localhost` is your MySQL host
-* `latest` is the WordPress version; could also be `3.7`, `3.6.2` etc.
+* `latest` is the WordPress version; could also be `4.5`, `4.6` etc.
 * [PHPUnit is installed...](https://phpunit.de/manual/4.8/en/installation.html).
 
 The bash script installs a copy of WordPress and the WordPress unit testing tools in`/tmp`. It then creates a new tests database to be used while running tests. The bash script can be run multiple times without errors, but it will *not* overwrite previously existing files.
